@@ -1,0 +1,14 @@
+{
+ "n_fuels": 39,
+ "mean_MAE_cm_s": 20.26597987817035,
+ "median_MAE_cm_s": 10.512336745503395,
+ "worst_fuel": "CC1=CC(=CC=C1)C",
+ "worst_MAE_cm_s": 164.46386228299306,
+ "best_fuel": "C=CC=C",
+ "best_MAE_cm_s": 1.4829675504256628,
+ "mean_RMSE_cm_s": 22.601312074048135,
+ "mean_R2": -13.771742524436426,
+ "n_R2_above_0.8": 9,
+ "n_R2_at_or_below_0": 19,
+ "fraction_R2_above_0.8_percent": 23.076923076923077
+}
